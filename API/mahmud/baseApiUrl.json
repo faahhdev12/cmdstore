@@ -1,0 +1,24 @@
+{
+  "api": "https://mahmud-apis.vercel.app",
+  "apis": [
+    "https://mahmud-apis.vercel.app",
+    "https://mahmud-global-apis.onrender.com",
+    "https://chico-apihub.onrender.com",
+    "https://mahmud-global-apis-007.onrender.com"
+  ],
+  "mahmud": [
+    "https://mahmud-api-v700.onrender.com"
+  ],
+  "album": "https://mahmud-album-api.onrender.com",
+  "ytb": "https://mahmud-ytb.vercel.app",
+  "baby": "https://mahmud-baby.onrender.com",
+  "teach": "https://mahmud-jan.onrender.com",
+  "imgur": "https://mahmud-imgur.csb.app",
+  "mahmud69": "https://mahmud-alldl-api.onrender.com",
+  "find": "https://shazam-api-v4.onrender.com",
+  "mahmudexe": "https://mahmud-alldl-api.onrender.com",
+  "run": "https://messenger-bot-production-cca4137b.up.railway.app",
+  "store": "https://mahmud-alldl-api.onrender.com",
+  "glory": "https://glory-bot-production-1dbb1321.up.railway.app",
+  "mahmudpair": "https://mahmud-pair-h39g.onrender.com"
+}
